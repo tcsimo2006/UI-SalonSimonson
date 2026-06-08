@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css"> 
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Style+Script&display=swap" rel="stylesheet">   
+    <title>Salon Simonson</title>
+</head>
+<body>
+    <header>
+        <div class="headerLeft">
+            <h1 id="btnContact" >Contact Us</h1>
+            <h1 onclick="location.href='staff.html'">Meet the team</h1>
+        </div>
+        <div class="logo">
+            <h2 onclick="location.href='index.html'">S</h2>
+        </div>
+        <div class="btnContainer">
+            
+            <h1 onclick="location.href='pricing.html'">Pricing</h1>
+            <button onclick="location.href='booking.html'">Book Now</button>
+        </div>
+    </header>
+    <div class="hero">
+        <h1>Salon Simonson</h1>
+        <p>Hair Salon and Barber</p>
+        
+    </div>
+    <div class="subBody">
+        <div class="underHero">
+            <div class="textWrapper">
+                <h1>
+                    FOR THOSE WHO KNOW THE DIFFERENCE
+                </h1>
+                <h2>
+                    Where Precision <br> Becomes Art
+                </h2>
+                <hr>
+                <div class="pWrapper">
+                    <p>
+                        Salon Simonson was built on a single belief: that exceptional hair is never accidental.
+                        Our stylists and barbers bring decades of mastery to every appointment — crafting cuts, colors, and shaves with an unhurried hand and an uncompromising standard.
+                        This is where you come to look exactly like yourself, only better.
+                    </p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="contactUs" id="contact">
+            <hr>
+            <div class="contactWrapper">    
+                <h1>Get in Touch</h1>       
+                <div class="infoWrapper">
+                    <div class="pers">
+                        <div class="divInput">
+                            <h3>Full Name</h3>
+                            <input type="text" placeholder="Your Name">
+                        </div>
+                        <div class="divInput">
+                            <h3>Email</h3>
+                            <input type="email" placeholder="your@email.com">
+                        </div>
+                    </div>
+                    <div class="divInput">
+                        <h3>Service Request</h3>
+                        <select class = ServiceSelect>
+                            <option value="" disabled selected>Select a Service</option>
+                            <option value="cut">Cut</option>
+                            <option value="color">Color</option>
+                            <option value="shave">Shave</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+                    <div class="divInput">
+                        <h3>Message</h3>
+                        <textarea placeholder="Tell us a little about what you're looking for"></textarea>
+                    </div>
+                    <button class="submitBtn">Send</button>
+                </div>
+                <hr>
+                <div class="contactInfoWrapper">
+                    <div class="cInfo">
+                        <h3>Location</h3>
+                        <h4>75 Laurier Avenue East, Ottawa</h4>
+                    </div>
+                    <div class="cInfo">
+                        <h3>Hours</h3>
+                        <h4>Mon - Fri, 10am - 6pm</h4>
+                    </div>
+                    <div class="cInfo">
+                        <h3>Phone</h3>
+                        <h4>613-562-5802</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <svg class="gold-lines" viewBox="0 0 400 1200" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="goldLines" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#d4b46a"/>
+      <stop offset="50%" stop-color="#f7e8b0"/>
+      <stop offset="100%" stop-color="#d4b46a"/>
+    </linearGradient>
+  </defs>
+
+  <path d="M80 0 
+           C120 150 40 300 120 450 
+           C200 600 20 750 100 900 
+           C180 1050 60 1150 80 1200"
+        stroke="url(#goldLines)" 
+        stroke-width="3" 
+        fill="none" 
+        opacity="0.3"/>
+
+  <path d="M300 0 
+           C260 200 340 350 260 500 
+           C180 650 360 800 280 950 
+           C200 1100 320 1200 300 1200"
+        stroke="url(#goldLines)" 
+        stroke-width="2" 
+        fill="none" 
+        opacity="0.2"/>
+</svg>
+
+    </div>
+</body>
+<script src="script.js"></script>
+</html>

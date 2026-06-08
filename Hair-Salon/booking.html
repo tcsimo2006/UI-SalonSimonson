@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="booking.css"> 
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Style+Script&display=swap" rel="stylesheet">   
+    <title>Salon Simonson</title>
+</head>
+<body>
+<header>
+        <div class="headerLeft">
+            <h1 id="btnContact" >Contact Us</h1>
+            <h1 onclick="location.href='staff.html'">Meet the team</h1>
+        </div>
+        <div class="logo">
+            <h2 onclick="location.href='index.html'">S</h2>
+        </div>
+        <div class="btnContainer">
+            
+            <h1 onclick="location.href='pricing.html'">Pricing</h1>
+            <button onclick="location.href='booking.html'">Book Now</button>
+        </div>
+</header>
+<div class="heroWrapper">
+    <h1>Reserve Your Visit</h1>
+    <h2>Book an Appointment</h2>
+    <div class="stepWrapper">
+        <div class="step active" id="step1">
+            <div class="circle">1</div>
+            <h3>Service</h3>
+        </div>
+        <div class="step" id="step2">
+            <div class="circle">2</div>
+            <h3>Date & Time</h3>
+        </div>
+        <div class="step" id="step3">
+            <div class="circle">3</div>
+            <h3>Confirm</h3>
+        </div>
+    </div>
+</div>
+
+<div class="bookingWrapper">
+    <div class="bookStep" id="bookStep1">
+        <div class="booktopWrapper">
+            <div class="textWrapper">
+                <h1>Choose a service</h1>
+                <h2>Select a category then pick your service</h2>
+            </div>
+            <button class="btnSubmit">Continue</button>
+        </div>
+        <div class="service-grid">
+
+    <div class="service-card" id="card-haircuts" onclick="selectCategory(this,'Haircuts','sub-haircuts')">
+        <div class="sc-top">
+            <span class="sc-title">Haircuts</span>
+            <span class="sc-price">From $20</span>
+        </div>
+        <button class="toggle-sub" onclick="event.stopPropagation()">View options ▾</button>
+        <div class="sc-sub" id="sub-haircuts">
+            <div class="sub-option" onclick="event.stopPropagation();pickSub(this,'card-haircuts','Women\'s Cut & Style','$95')">
+                <span class="sub-name">Women's Cut & Style</span><span class="sub-price">$95</span>
+            </div>
+            <div class="sub-option" onclick="event.stopPropagation();pickSub(this,'card-haircuts','Men\'s Cut & Style','$65')">
+                <span class="sub-name">Men's Cut & Style</span><span class="sub-price">$65</span>
+            </div>
+            <div class="sub-option" onclick="event.stopPropagation();pickSub(this,'card-haircuts','Children\'s Cut','$45')">
+                <span class="sub-name">Children's Cut</span><span class="sub-price">$45</span>
+            </div>
+            <div class="sub-option" onclick="event.stopPropagation();pickSub(this,'card-haircuts','Fringe Trim','$20')">
+                <span class="sub-name">Fringe Trim</span><span class="sub-price">$20</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="service-card" id="card-colour" onclick="selectCategory(this,'Colour & Highlights','sub-colour')">
+        <div class="sc-top">
+            <span class="sc-title">Colour & Highlights</span>
+            <span class="sc-price">From $55</span>
+        </div>
+        <button class="toggle-sub" onclick="event.stopPropagation()">View options ▾</button>
+        <div class="sc-sub" id="sub-colour">
+            <div class="sub-option" onclick="event.stopPropagation();pickSub(this,'card-colour','Full Colour','$120+')">
+                <span class="sub-name">Full Colour</span><span class="sub-price">$120+</span>
+            </div>
+            <div class="sub-option" onclick="event.stopPropagation();pickSub(this,'card-colour','Balayage','$180+')">
+                <span class="sub-name">Balayage</span><span class="sub-price">$180+</span>
+            </div>
+            <div class="sub-option" onclick="event.stopPropagation();pickSub(this,'card-colour','Highlights','$150+')">
+                <span class="sub-name">Highlights</span><span class="sub-price">$150+</span>
+            </div>
+            <div class="sub-option" onclick="event.stopPropagation();pickSub(this,'card-colour','Toner','$55')">
+                <span class="sub-name">Toner</span><span class="sub-price">$55</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="service-card" id="card-beard" onclick="selectCategory(this,'Beard & Shave','sub-beard')">
+        <div class="sc-top">
+            <span class="sc-title">Beard & Shave</span>
+            <span class="sc-price">From $20</span>
+        </div>
+        <button class="toggle-sub" onclick="event.stopPropagation()">View options ▾</button>
+        <div class="sc-sub" id="sub-beard">
+            <div class="sub-option" onclick="event.stopPropagation();pickSub(this,'card-beard','Beard Trim & Shape','$45')">
+                <span class="sub-name">Beard Trim & Shape</span><span class="sub-price">$45</span>
+            </div>
+            <div class="sub-option" onclick="event.stopPropagation();pickSub(this,'card-beard','Hot Towel Shave','$65')">
+                <span class="sub-name">Hot Towel Shave</span><span class="sub-price">$65</span>
+            </div>
+            <div class="sub-option" onclick="event.stopPropagation();pickSub(this,'card-beard','Cut & Beard Combo','$95')">
+                <span class="sub-name">Cut & Beard Combo</span><span class="sub-price">$95</span>
+            </div>
+            <div class="sub-option" onclick="event.stopPropagation();pickSub(this,'card-beard','Moustache Trim','$20')">
+                <span class="sub-name">Moustache Trim</span><span class="sub-price">$20</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="service-card" id="card-treatments" onclick="selectCategory(this,'Treatments & Styling','sub-treatments')">
+        <div class="sc-top">
+            <span class="sc-title">Treatments & Styling</span>
+            <span class="sc-price">From $55</span>
+        </div>
+        <button class="toggle-sub" onclick="event.stopPropagation()">View options ▾</button>
+        <div class="sc-sub" id="sub-treatments">
+            <div class="sub-option" onclick="event.stopPropagation();pickSub(this,'card-treatments','Keratin Treatment','$220+')">
+                <span class="sub-name">Keratin Treatment</span><span class="sub-price">$220+</span>
+            </div>
+            <div class="sub-option" onclick="event.stopPropagation();pickSub(this,'card-treatments','Deep Conditioning','$55')">
+                <span class="sub-name">Deep Conditioning</span><span class="sub-price">$55</span>
+            </div>
+            <div class="sub-option" onclick="event.stopPropagation();pickSub(this,'card-treatments','Blowout & Style','$75')">
+                <span class="sub-name">Blowout & Style</span><span class="sub-price">$75</span>
+            </div>
+            <div class="sub-option" onclick="event.stopPropagation();pickSub(this,'card-treatments','Scalp Treatment','$65')">
+                <span class="sub-name">Scalp Treatment</span><span class="sub-price">$65</span>
+            </div>
+        </div>
+    </div>
+    </div>
+</div>
+<div class="bookStep" id="bookStep2" style="display:none;">
+    <div class="booktopWrapper">
+        <div class="textWrapper">
+            <h1>Pick a Date & Time</h1>
+            <h2>Available Tuesday through Saturday</h2>
+        </div>
+        <div class="btnRow">
+            <button class="btnBack" onclick="goToStep(1)">← Back</button>
+            <button class="btnSubmit" onclick="goToStep(3)">Review Booking</button>
+        </div>
+    </div>
+
+    <div class="formWrapper">
+        <div class="form-row">
+            <div class="fg">
+                <label class="fl">Preferred Date</label>
+                <input class="fi" type="date" id="dateInput">
+            </div>
+            <div class="fg">
+                <label class="fl">Preferred Time</label>
+                <select class="fi" id="timeInput">
+                    <option value="">Select a time</option>
+                    <option>10:00 AM</option>
+                    <option>10:30 AM</option>
+                    <option>11:00 AM</option>
+                    <option>11:30 AM</option>
+                    <option>1:00 PM</option>
+                    <option>1:30 PM</option>
+                    <option>2:00 PM</option>
+                    <option>3:00 PM</option>
+                    <option>4:00 PM</option>
+                    <option>5:00 PM</option>
+                </select>
+            </div>
+        </div>
+        <div class="fg">
+            <label class="fl">Stylist Preference</label>
+            <select class="fi" id="stylistInput">
+                <option value="">No preference</option>
+                <option>Alexandra Simonson</option>
+                <option>Marcus Belleau</option>
+                <option>Isabelle Fontaine</option>
+            </select>
+        </div>
+        <div class="form-row">
+            <div class="fg">
+                <label class="fl">First Name</label>
+                <input class="fi" type="text" id="fname" placeholder="Your name">
+            </div>
+            <div class="fg">
+                <label class="fl">Email</label>
+                <input class="fi" type="email" id="femail" placeholder="your@email.com">
+            </div>
+        </div>
+    </div>
+</div>
+<div class="bookingStep" id="bookStep3" style="display:none;">
+    <div class="booktopWrapper">
+        <div class="textWrapper">
+            <h1>Confirm Your Booking</h1>
+            <h2>Please review your details before confirming</h2>
+        </div>
+        <div class="btnRow">
+            <button class="btnBack" onclick="goToStep(2)">← Back</button>
+            <button class="btnSubmit" onclick="confirmBooking()">Confirm Appointment</button>
+        </div>
+    </div>
+
+    <div class="confirmWrapper">
+        <div class="confirm-box">
+            <div class="confirm-row">
+                <span class="confirm-label">Service</span>
+                <span class="confirm-val" id="c-service">—</span>
+            </div>
+            <div class="confirm-row">
+                <span class="confirm-label">Price</span>
+                <span class="confirm-val" id="c-price">—</span>
+            </div>
+            <div class="confirm-row">
+                <span class="confirm-label">Date</span>
+                <span class="confirm-val" id="c-date">—</span>
+            </div>
+            <div class="confirm-row">
+                <span class="confirm-label">Time</span>
+                <span class="confirm-val" id="c-time">—</span>
+            </div>
+            <div class="confirm-row">
+                <span class="confirm-label">Stylist</span>
+                <span class="confirm-val" id="c-stylist">—</span>
+            </div>
+            <div class="confirm-row">
+                <span class="confirm-label">Name</span>
+                <span class="confirm-val" id="c-name">—</span>
+            </div>
+            <div class="confirm-row">
+                <span class="confirm-label">Email</span>
+                <span class="confirm-val" id="c-email">—</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="bookingStep" id="bookStep4" style="display:none;">
+    <div class="successWrapper">
+        <p class="success-icon">✦</p>
+        <h2 class="success-title">You're all set</h2>
+        <p class="success-sub">Thank you — a confirmation has been sent to your email.<br>We look forward to seeing you at Salon Simonson.</p>
+        <button class="btnSubmit" onclick="location.href='index.html'">Back to Home</button>
+    </div>
+</div>
+<script src="booking.js"></script>
+</body>
+</html>
